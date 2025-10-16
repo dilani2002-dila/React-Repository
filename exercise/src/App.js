@@ -1,10 +1,11 @@
-import logo from './logo.svg';
+/*import logo from './logo.svg';
 import './App.css';
-import Praroz from './components/Praroz';
+import Praroz from './components/Praroz';*/
+import Table from './components/Table';
 
 function App() {
   return (
-    <Praroz></Praroz>
+    <Table></Table>
   );
 }
 
